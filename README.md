@@ -40,3 +40,4 @@ class MyReport:
 
 `python -m app.reporting.cli --files ... --report <report_name>
 `
+
